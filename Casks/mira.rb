@@ -1,6 +1,6 @@
 cask "mira" do
-  version "0.2.0"
-  sha256 "776473f6263f1805e9de0560af928811275e64bb831165f5c89ed22d037890d0"
+  version "0.2.1"
+  sha256 "5b4c63e013ecaf8aafef2729760564f344bc55452b615776f9f7eb57edc2ca61"
 
   url "https://github.com/Surfire/Mira/releases/download/v#{version}/Mira-macos-arm64.zip"
   name "Mira"
