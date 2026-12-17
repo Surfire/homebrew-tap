@@ -1,8 +1,8 @@
 cask "lumen" do
-  version "0.12.0"
-  sha256 "f7e2d3847fe5ac146ff861d58783b04e526642d4f2c6bbe225af5a3f66e5875a"
+  version "0.12.1"
+  sha256 "c258823fedc132e1e578b5010bf944ccad02643ac186a7e9bd36f1abe850c0c9"
 
-  url "https://github.com/Surfire/Lumen/releases/download/v#{version}/Lumen-macos-arm64.zip"
+  url "https://github.com/Surfire/Lumen/releases/download/v#{version}/Lumen-macos-universal.zip"
   name "Lumen"
   desc "Millisecond macOS whole-disk search, Open/Save Quick Switch, and offline AI launcher"
   homepage "https://github.com/Surfire/Lumen"
@@ -11,8 +11,6 @@ cask "lumen" do
     url :url
     strategy :github_latest
   end
-
-  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "Lumen.app"
