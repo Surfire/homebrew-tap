@@ -1,6 +1,6 @@
 cask "lumen" do
-  version "0.12.1"
-  sha256 "c258823fedc132e1e578b5010bf944ccad02643ac186a7e9bd36f1abe850c0c9"
+  version "0.13.0"
+  sha256 "562ba8807b8bfc9404061f3509cfdf26a118a20e079a3f75ed1a5fa71e0b1e82"
 
   url "https://github.com/Surfire/Lumen/releases/download/v#{version}/Lumen-macos-universal.zip"
   name "Lumen"
