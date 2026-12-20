@@ -1,6 +1,6 @@
 cask "vela" do
-  version "0.8.1"
-  sha256 "bf8a35ab475de3748915069ddf1df628db0764ea7b7b48c7e29628aadfc2659c"
+  version "0.8.2"
+  sha256 "f54a1e72818e116d8606814b70612a21d4953eb9340314443266764f68e828c2"
 
   url "https://github.com/Surfire/Vela/releases/download/v#{version}/Vela-macos-arm64.zip"
   name "Vela"
