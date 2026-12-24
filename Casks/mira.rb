@@ -1,6 +1,6 @@
 cask "mira" do
-  version "0.2.3"
-  sha256 "be29b66709b1e17ec66f82de45d758e36d5137d8f052a5e46e2cf5dca0731838"
+  version "0.3.0"
+  sha256 "f68d58f084ef997e3e18dc107ec911a86744240cb3fb48a7b7e1382ed4b1cc36"
 
   url "https://github.com/Surfire/Mira/releases/download/v#{version}/Mira-macos-arm64.zip"
   name "Mira"
@@ -25,8 +25,7 @@ cask "mira" do
 
     Quick start:
       brew install incoai/tap/splash
-      mkdir -p ~/.config/mira && mira init-config > ~/.config/mira/mira.toml
-      mira diagnose
+      mira diagnose --fix
   EOS
 
   uninstall quit: "io.mira.studio"
